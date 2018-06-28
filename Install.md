@@ -1,3 +1,3 @@
+# インストール方法
 
- [インストール方法](https://github.com/h-nari/FFmpeg/blob/master/INSTALL.md)と同様に
-行ってください。
+* オリジナルのFFmpegと同じく行ってください。 [オリジナルのインストール方法](https://github.com/h-nari/FFmpeg/blob/master/INSTALL.md)。
