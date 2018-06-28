@@ -42,6 +42,18 @@ hlm形式のファイルが書かれます。
 
 ## RGBのビット配置を変更する例
 
+LEDモジュールで、コネクタのRGBの信号がずれている場合があります。
+例えば 
+[LSLM-6432P4B](http://www.humblesoft.com/products/HSES-LMC/led_module.html)では、
+本来RBGとならぶところ、BGRという配置になっています。　　　　
+
+この場合 `-hlm_bits 2,0,1,5,3,4` というオプションを追加してやると、
+この配置用のファイルが出力され、正しい色で表示されます。　　　
+コマンド全体は、例えば次のようになります。
+
+    ffmpeg -i source.avi -vf lutyuv="y=gammaval(3)" -pix_fmt rgba -s 64x32 -hlm_bits 2,0,1,5,3,4　-y output.hlm
+
+
 
 
 
